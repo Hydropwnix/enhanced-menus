@@ -65,7 +65,7 @@ In the launcher, open **Content → Mods → Browse the mod index**, choose Enha
 
 ### 2. The game file
 
-1. Download **Enhanced-Menus-Game-File-v3.1.4.zip** from the [latest release](https://github.com/Hydropwnix/enhanced-menus/releases/latest) and unzip it.
+1. Download **EMM.Game.File.v3.1.4.zip** from the [latest release](https://github.com/Hydropwnix/enhanced-menus/releases/latest) and unzip it.
 2. Close the game and the launcher.
 3. In your game folder, rename `avalanche-game.exe` to `avalanche-game.original.exe`. That's your backup.
 4. Copy `avalanche-game.exe` from the download into the game folder.
