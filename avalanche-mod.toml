@@ -1,0 +1,25 @@
+# The listing on projavalanche.com/mods. Title, author, version and description come from the mod itself.
+# Rules: https://projavalanche.com/mods/publish/
+
+format = 1
+summary = "Mouse and keyboard menus, 3D riders, a shop, HD icons, cheats and your own music. Needs the game file on its page."
+categories = ["overhaul", "quality-of-life", "soundtrack"]
+
+[gallery]
+# The icon: square, PNG or JPEG, at least 256 x 256, at most 1 MB.
+icon = "media/icon.png"
+# Up to 12 pictures, PNG or JPEG, at most 8 MB each, shown in this order.
+images = [
+  { file = "media/01-main-menu.png", caption = "The main menu, with your own background behind the globe" },
+  { file = "media/02-music-player.png", caption = "The Music Player, playing your own songs" },
+  { file = "media/03-cheat-menu.png", caption = "The Cheat Menu, for single player" },
+  { file = "media/04-settings.png", caption = "Enhanced Menus in Options → Mods" },
+  { file = "media/05-test-peak.png", caption = "The developers' unused Test Peak, in the Rockies" },
+  { file = "media/06-medal-targets.png", caption = "Test Track, with the sharper heads in Medal Targets" },
+  { file = "media/07-character-select.png", caption = "Character select, with your rider in 3D" },
+  { file = "media/08-equipment.png", caption = "The equipment menu" },
+  { file = "media/09-shop-suits.png", caption = "The shop: suits" },
+  { file = "media/10-shop-boards.png", caption = "The shop: boards, including your own" },
+  { file = "media/11-shop-gear.png", caption = "The shop: gear" },
+  { file = "media/12-shop-mods.png", caption = "The shop: mods" },
+]
