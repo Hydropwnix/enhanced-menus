@@ -65,10 +65,10 @@ In the launcher, open **Content → Mods → Browse the mod index**, choose Enha
 
 ### 2. The game file
 
-1. Download **Enhanced-Menus-v3.1.4.zip** from the [latest release](https://github.com/Hydropwnix/enhanced-menus/releases/latest) and unzip it.
+1. Download **Enhanced-Menus-Game-File-v3.1.4.zip** from the [latest release](https://github.com/Hydropwnix/enhanced-menus/releases/latest) and unzip it.
 2. Close the game and the launcher.
 3. In your game folder, rename `avalanche-game.exe` to `avalanche-game.original.exe`. That's your backup.
-4. Copy `avalanche-game.exe` from the download's **Game Update** folder into the game folder.
+4. Copy `avalanche-game.exe` from the download into the game folder.
 5. Start the game.
 
 The game file is Project Avalanche v0.4.4 with the Enhanced Menus changes added. If the launcher updates the game or you use **Verify files**, do step 4 again. If Windows says it protected your PC, choose **More info → Run anyway**. On Linux (Wine or Proton), follow the same steps in the game folder inside your prefix.
